@@ -19,32 +19,26 @@ section,footer{padding:clamp(56px,8vw,112px) max(5vw,20px)}.w{max-width:1200px;m
 </style></head><body>
 
 <style>
-#top{position:relative;min-height:max(720px,min(820px,100svh));padding-top:24px;color:var(--l);overflow:hidden;display:flex;flex-direction:column}
-#sc{position:absolute;inset:0;width:100%;height:100%}#top>div,nav{position:relative}
-.nt{--k:url(#k1);--su:#3c5d48;--m1:#1f3c30;--m2:#19322a;--ln:#35584a;--sd:#243c2c;--p:#0f1d15}
-.dy{--k:url(#k2);--su:#fbe9b7;--m1:#2f8f86;--m2:#1f726c;--ln:#bfe0cf;--sd:#dcc08a;--p:#174036}
-nav .lg img{display:block}nav{display:flex;align-items:flex-start;gap:28px;width:100%;max-width:1200px;margin:0 auto}nav .lg{display:flex;align-items:center;gap:12px;margin-right:auto;fill:var(--o)}
+#top{position:relative;min-height:max(620px,min(860px,100svh - 74px));padding-top:24px;padding-bottom:0;color:#fff;display:flex;flex-direction:column}
+#sc{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 100%}#top>div,#top>nav,#top>form{position:relative;z-index:2}
+#top::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#0c343f99,#0c343f80 34%,#0c343f00 60%),linear-gradient(#0c343f8c,#0c343f00 22%)}
+nav{display:flex;align-items:flex-start;gap:28px;width:100%;max-width:1200px;margin:0 auto}nav .lg{margin-right:auto}nav .lg img{display:block}
 nav a{text-decoration:none;font-weight:500}nav .n{line-height:50px}nav .n:hover{text-decoration:underline;text-underline-offset:6px}
-.hx{width:100%;max-width:1200px;margin:auto;padding:16px 0 32px}.hx>*{max-width:540px}h1{font-size:clamp(40px,5.4vw,68px)}.hx p{font-size:19px;margin:22px 0 30px;max-width:46ch}
-.ac{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center}
-@media(max-width:860px){nav .n{display:none}nav{gap:12px}nav .lg img{width:64px;height:89px}nav .b{padding:8px 14px;font-size:15px;white-space:nowrap}#top{min-height:0;padding-bottom:470px}#sc{top:auto;height:520px}.hx{margin-top:48px}}
+.hx{width:100%;max-width:1200px;margin:auto;padding:16px 0 32px}.hx>*{max-width:560px}h1{font-size:clamp(42px,5.8vw,76px);line-height:1.04}.hx p{font-size:20px;margin:22px 0 0;max-width:44ch}
+.rb{width:100%;max-width:1200px;margin:0 auto -58px;box-shadow:0 10px 30px #1a2e2333;display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:16px;align-items:end;background:#fff;color:var(--g);border-radius:6px;padding:20px 22px}.rb .b{min-height:50px;border:0;font:600 17px Figtree,Arial,sans-serif;cursor:pointer}
+#top>.lc{position:absolute;right:max(5vw,20px,(100% - 1200px)/2);bottom:76px;font-size:15px;font-weight:500;background:#122219b3;padding:7px 14px;border-radius:4px}
+@media(max-width:860px){nav .n{display:none}nav{gap:12px}nav .b{padding:8px 14px;font-size:15px;white-space:nowrap}nav .lg img{width:64px;height:89px}#sc{object-position:76% 100%}#top::before{background:linear-gradient(#0c343fb8,#0c343f94 50%,#0c343f00 72%)}.hx{margin:24px auto 0;padding-bottom:190px}.rb .b{grid-column:1/-1}.rb label:nth-child(3){grid-column:1/-1}.rb{grid-template-columns:1fr 1fr;gap:12px;padding:16px}#top>.lc{display:none}}
 </style>
 <main id="home"><section id="top">
-<svg id="sc" viewBox="0 0 1600 900" preserveAspectRatio="xMaxYMid slice" role="img" aria-label="A casa do logotipo da Kasa Pronta como janela para a praia, com mar, areia e coqueiros">
-<defs><linearGradient id="k1" x2="0" y2="1"><stop stop-color="#1a2e23"/><stop offset=".95" stop-color="#2f5140"/></linearGradient><linearGradient id="k2" x2="0" y2="1"><stop offset=".25" stop-color="#1f7068"/><stop offset=".95" stop-color="#b9d3a6"/></linearGradient>
-<clipPath id="hc"><path d="M1025 368 1267 163 1500 356V711H1025z"/></clipPath>
-<g id="cq"><path d="M-7 0Q14-140-6-268L6-270Q32-130 13 0z"/><path d="M0-268Q-60-330-128-262-70-286 0-262ZM0-268Q-46-250-88-180-40-226 4-258ZM0-268Q30-350 104-330 46-312 6-262ZM0-268Q80-300 126-222 66-262 2-260ZM0-268Q50-240 62-168 28-222-2-258ZM0-268Q-34-340-92-342-34-310-4-262Z"/></g>
-<g id="cena"><rect width="1600" height="560" style="fill:var(--k)"/><circle cx="1130" cy="500" r="74" style="fill:var(--su)"/><rect y="520" width="1600" height="200" style="fill:var(--m1)"/><path d="M0 590Q400 560 800 592T1600 584V760H0z" style="fill:var(--m2)"/>
-<g style="stroke:var(--ln)" stroke-width="4" stroke-linecap="round"><path d="M1070 540h120M1094 556h74M1080 574h50M620 548h90M240 566h130M1390 552h90M860 612h110M420 634h70M1300 610h60"/></g>
-<path d="M0 760Q260 668 640 700T1200 668 1600 690V900H0z" style="fill:var(--sd)"/>
-<g style="fill:var(--p)"><use href="#cq" transform="translate(96 800) scale(1.7) rotate(6)"/><use href="#cq" transform="translate(300 770) scale(1.15) rotate(-7)"/><use href="#cq" transform="translate(760 730) scale(.8) rotate(8)"/><use href="#cq" transform="translate(850 742) scale(1.02) rotate(-4)"/><use href="#cq" transform="translate(1080 720) scale(.74) rotate(9)"/><use href="#cq" transform="translate(1570 800) scale(1.5) rotate(-9)"/></g></g></defs>
-<use href="#cena" class="nt"/><g clip-path="url(#hc)"><use href="#cena" class="dy"/></g><image href="marca.webp" x="1003" y="140" width="537" height="597"/></svg>
+<img id="sc" src="carneiros.jpg" alt="Praia dos Carneiros, com coqueiros altos sobre a areia clara, guarda-sóis e barcos no mar" width="2100" height="1211" fetchpriority="high">
 <nav aria-label="Principal"><a class="lg" href="#top" aria-label="Kasa Pronta, início"><img src="logo.png" alt="" width="82" height="114"></a><a class="n" href="#cuidado">O que cuidamos</a><a class="n" href="#concierge">Concierge</a><a class="n" href="#celebrar">Celebrações</a><a class="b" href="#reserva">Fazer reserva</a></nav>
-<div class="hx"><h1>Você chega.<br>A experiência<br>já começou.</h1><p>Preparamos a casa que você alugou em Carneiros, cuidamos da sua estadia e abrimos as portas do destino. O seu tempo fica livre desde o primeiro minuto.</p><div class="ac"><a class="b" href="#reserva">Montar minha reserva</a><a href="#cuidado">Ver o que cuidamos</a></div></div>
+<div class="hx"><h1>Você chega.<br>A experiência<br>já começou.</h1><p>Preparamos a casa que você alugou em Carneiros e cuidamos da sua estadia. O seu tempo fica livre desde o primeiro minuto.</p></div>
+<div class="lc">Praia dos Carneiros, Tamandaré, PE</div>
+<form class="rb" id="rb"><label>Chegada<input id="hi" type="date"></label><label>Saída<input id="hf" type="date"></label><label>Pessoas<input id="hp" type="number" min="1" max="40" inputmode="numeric"></label><button class="b">Montar minha reserva</button></form>
 </section>
 
 <style>
-#luxo{background:var(--l)}.lx{display:grid;grid-template-columns:5fr 6fr;gap:40px 80px;align-items:start}.lx p{margin-top:22px}
+#luxo{background:var(--l);padding-top:clamp(130px,14vw,180px)}@media(max-width:860px){#luxo{padding-top:120px}}.lx{display:grid;grid-template-columns:5fr 6fr;gap:40px 80px;align-items:start}.lx p{margin-top:22px}
 .lx ul{list-style:none;margin:0;padding:0;font:clamp(23px,2.4vw,31px)/1.25 'Gilda Display',Georgia,serif}.lx li{padding:13px 0;border-bottom:1px solid #b9c6ba}
 @media(max-width:860px){.lx{grid-template-columns:1fr}}
 </style>
@@ -60,7 +54,7 @@ nav a{text-decoration:none;font-weight:500}nav .n{line-height:50px}nav .n:hover{
 <section id="cuidado"><div class="w"><h2>Cuidamos do antes, do durante e do que há lá fora</h2><div class="pl">
 <article><img src="antes.jpg" alt="Flores e frutas frescas na mesa da casa" width="900" height="600" loading="lazy"><h3>Antes da chegada</h3><p>A casa pronta para ser vivida quando você abrir a porta.</p><ul><li>Geladeira e despensa abastecidas e organizadas</li><li>Bebidas climatizadas</li><li>Flores, ambientação e mesa posta</li><li>Cartão de boas-vindas</li><li>Atenção a crianças, bebês e pets</li></ul></article>
 <article><img src="durante.jpg" alt="Cozinheiro preparando legumes na bancada" width="900" height="600" loading="lazy"><h3>Durante a hospedagem</h3><p>Uma pessoa cuida dos detalhes enquanto você aproveita.</p><ul><li>Cozinheiras, churrasqueiros e arrumadeiras</li><li>Café da manhã preparado na casa</li><li>Reposição de produtos</li><li>Experiências gastronômicas</li></ul></article>
-<article><img src="destino.jpg" alt="Coqueiral à beira-mar em praia de águas claras" width="900" height="600" loading="lazy"><h3>No destino</h3><p>Escolhas de quem conhece Carneiros, já reservadas.</p><ul><li>Restaurantes com reserva feita</li><li>Passeios náuticos com bebidas geladas, frios e frutas</li><li>Sunsets organizados para o seu grupo</li><li>Beach clubs e receptivo</li></ul></article></div>
+<article><img src="destino.jpg" alt="Capela de São Benedito, na Praia dos Carneiros, cercada de coqueiros" width="900" height="600" loading="lazy"><h3>No destino</h3><p>Escolhas de quem conhece Carneiros, já reservadas.</p><ul><li>Restaurantes com reserva feita</li><li>Passeios náuticos com bebidas geladas, frios e frutas</li><li>Sunsets organizados para o seu grupo</li><li>Beach clubs e receptivo</li></ul></article></div>
 <p class="av">Não alugamos imóveis. Cuidamos da casa ou do flat que você já reservou.</p></div></section>
 
 <style>
@@ -145,7 +139,7 @@ footer{background:var(--g);color:var(--l)}.ft{display:grid;grid-template-columns
 </style>
 <footer><div class="w ft"><div><img src="logo.png" alt="Kasa Pronta" width="165" height="229" loading="lazy"></div>
 <div><h3>Nascemos em Carneiros</h3><p>Hospitalidade, concierge e experiências personalizadas, em Pernambuco e prontos para chegar a outros destinos.</p></div>
-<div><h3>Onde estamos</h3><p>R. Geane Maria do Nascimento, 72, Eco Resort<br>Bairro dos Carneiros, Tamandaré, PE</p><p>Você chega. A experiência já começou.</p></div></div></footer>
+<div><h3>Onde estamos</h3><p>R. Geane Maria do Nascimento, 72, Eco Resort<br>Bairro dos Carneiros, Tamandaré, PE</p><p>Você chega. A experiência já começou.</p><p style="font-size:14px">Fotos da praia: Bruno Ferreira Martins e Marcus Dall Col, Unsplash</p></div></div></footer>
 
 <script>{
 // Número com DDI e DDD, só dígitos. Ex.: '5581999999999'. Vazio: o WhatsApp pede para escolher o contato.
@@ -224,6 +218,8 @@ $('cat').addEventListener('click',e=>{const b=e.target.closest('button[data-d]')
 $('cop').onclick=async()=>{try{await navigator.clipboard.writeText($('msg').textContent);$('cop').textContent='Mensagem copiada'}catch{$('cop').textContent='Selecione o texto e copie'}setTimeout(()=>$('cop').textContent='Copiar mensagem',2500)};
 document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{S.plano=+b.dataset.p;$('pl'+S.plano).checked=true;up()}));
 document.querySelectorAll('[data-t]').forEach(b=>b.addEventListener('click',()=>{fop='Todos';ops()}));
+$('hi').oninput=()=>$('hf').min=$('hi').value;
+$('rb').onsubmit=e=>{e.preventDefault();[['hi','ini'],['hf','fim'],['hp','pes']].forEach(([a,b])=>{if($(a).value)$(b).value=$(a).value});up();location.hash='#reserva'};
 // a reserva é uma página própria: #reserva, #reserva-opcionais etc.
 const go=i=>{const h='#reserva-'+HS[i];location.hash==h?rota():location.hash=h};
 function rota(){const h=location.hash.slice(1),r=h.startsWith('reserva')||h=='chegada',antes=!$('reserva').hidden;$('reserva').hidden=!r;$('home').hidden=r;
